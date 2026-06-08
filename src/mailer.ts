@@ -3,7 +3,7 @@ import { GeneratedScript } from "./types";
 
 export async function sendEmail(scripts: GeneratedScript[]): Promise<void> {
   const user = requireEnv("GMAIL_USER");
-  const pass = requireEnv("GMAIL_APP_PASSWORD");
+  const pass = requireEnv("GMAIL_APP_PASSWORD").replace(/\s+/g, "");
   const recipient = requireEnv("RECIPIENT_EMAIL");
 
   const transporter = nodemailer.createTransport({
