@@ -4,8 +4,6 @@ on:
   schedule:
     # Runs every day at 9:00 AM Asia/Kolkata. GitHub cron uses UTC.
     - cron: "30 3 * * *"
-    # Backup run at 9:10 AM Asia/Kolkata in case GitHub's scheduled queue is delayed.
-    - cron: "40 3 * * *"
   workflow_dispatch:
 
 jobs:
